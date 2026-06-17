@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delete Your Account – SwiftMap</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #09090E;
+      color: #E0E0F0;
+      line-height: 1.7;
+      padding: 0 16px 60px;
+    }
+    header {
+      background: #12121A;
+      border-bottom: 1px solid #252535;
+      padding: 28px 16px 20px;
+      text-align: center;
+    }
+    header .brand { color: #00C6FF; font-size: 26px; font-weight: 900; letter-spacing: .5px; }
+    header h1 { color: #fff; font-size: 20px; font-weight: 700; margin-top: 6px; }
+    header .updated { color: #8888AA; font-size: 13px; margin-top: 4px; }
+    .container { max-width: 720px; margin: 0 auto; }
+    h2 {
+      color: #00C6FF;
+      font-size: 16px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin: 36px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #252535;
+    }
+    p { color: #C0C0D8; font-size: 15px; margin-bottom: 12px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    li { color: #C0C0D8; font-size: 15px; margin-bottom: 6px; }
+    a { color: #00C6FF; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Step cards */
+    .step-card {
+      background: #1A1A24;
+      border: 1px solid #252535;
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin: 14px 0 8px;
+    }
+    .step-card .step-num {
+      display: inline-block;
+      background: #00C6FF;
+      color: #09090E;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      padding: 3px 10px;
+      border-radius: 20px;
+      margin-bottom: 10px;
+    }
+    .step-card h3 { color: #fff; font-size: 15px; font-weight: 700; margin-bottom: 6px; }
+    .step-card p { margin-bottom: 0; }
+
+    /* Retention table */
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0 20px;
+      font-size: 14px;
+    }
+    .data-table th {
+      background: #1A1A24;
+      color: #fff;
+      text-align: left;
+      padding: 10px 12px;
+      border: 1px solid #252535;
+      font-weight: 600;
+    }
+    .data-table td {
+      color: #C0C0D8;
+      padding: 10px 12px;
+      border: 1px solid #252535;
+      vertical-align: top;
+    }
+    .data-table tr:nth-child(even) td { background: #111118; }
+
+    /* Warning banner */
+    .warning-box {
+      background: #1F1810;
+      border: 1px solid #5A3A10;
+      border-left: 4px solid #F59E0B;
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin: 16px 0;
+    }
+    .warning-box p { color: #D4A04A; margin: 0; font-size: 14px; }
+
+    /* Email request box */
+    .email-box {
+      background: #101A1F;
+      border: 1px solid #1A3A4A;
+      border-left: 4px solid #00C6FF;
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin: 16px 0 24px;
+    }
+    .email-box p { margin-bottom: 8px; }
+    .email-box p:last-child { margin-bottom: 0; }
+    .email-box code {
+      display: block;
+      background: #0D1318;
+      color: #00C6FF;
+      font-family: "Menlo", "Consolas", monospace;
+      font-size: 13px;
+      padding: 12px 14px;
+      border-radius: 8px;
+      margin-top: 8px;
+      white-space: pre-wrap;
+      word-break: break-all;
+    }
+
+    /* Company box */
+    .company-box {
+      background: #1A1A24;
+      border: 1px solid #252535;
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin: 16px 0 24px;
+    }
+    .company-box p { margin: 0; }
+    .company-box .name { color: #fff; font-weight: 700; font-size: 16px; margin-bottom: 8px; }
+    .company-box .line { color: #8888AA; font-size: 14px; margin-bottom: 3px; }
+
+    footer {
+      text-align: center;
+      color: #55556A;
+      font-size: 12px;
+      padding-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="brand">SwiftMap</div>
+  <h1>Delete Your Account</h1>
+  <div class="updated">Last updated: 17 June 2026</div>
+</header>
+
+<div class="container">
+
+  <h2>1. What Happens When You Delete Your Account</h2>
+  <p>Deleting your SwiftMap account is permanent. The following describes exactly what is removed and what is retained for legal reasons.</p>
+
+  <table class="data-table">
+    <thead>
+      <tr>
+        <th>Data category</th>
+        <th>Action on deletion</th>
+        <th>Retention period</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Profile</strong> (name, email, avatar, bio)</td>
+        <td>Permanently deleted</td>
+        <td>Immediately</td>
+      </tr>
+      <tr>
+        <td><strong>Location history</strong></td>
+        <td>Permanently deleted</td>
+        <td>Immediately</td>
+      </tr>
+      <tr>
+        <td><strong>KYC / identity documents</strong></td>
+        <td>Deleted from Stripe Identity</td>
+        <td>Within 30 days</td>
+      </tr>
+      <tr>
+        <td><strong>Chat messages</strong></td>
+        <td>Permanently deleted</td>
+        <td>Immediately</td>
+      </tr>
+      <tr>
+        <td><strong>Push notification tokens</strong></td>
+        <td>Removed at sign-out / deletion</td>
+        <td>Immediately</td>
+      </tr>
+      <tr>
+        <td><strong>Transaction records</strong></td>
+        <td>Anonymised and retained</td>
+        <td>7 years (Romanian accounting law)</td>
+      </tr>
+      <tr>
+        <td><strong>Dispute / report records</strong></td>
+        <td>Retained for fraud prevention</td>
+        <td>Up to 3 years</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="warning-box">
+    <p>⚠️ <strong>Important:</strong> Any wallet balance remaining at the time of deletion will be forfeited unless a cashout has been initiated beforehand. Please withdraw your balance before deleting your account.</p>
+  </div>
+
+  <h2>2. Delete from Inside the App</h2>
+  <p>If you still have the SwiftMap app installed, this is the fastest way to delete your account and all associated data immediately.</p>
+
+  <div class="step-card">
+    <span class="step-num">Step 1</span>
+    <h3>Open the app and go to your Profile</h3>
+    <p>Tap the <strong>Profile</strong> tab at the bottom of the screen.</p>
+  </div>
+
+  <div class="step-card">
+    <span class="step-num">Step 2</span>
+    <h3>Scroll down to Settings</h3>
+    <p>In the Settings section, tap <strong>Delete Account</strong>.</p>
+  </div>
+
+  <div class="step-card">
+    <span class="step-num">Step 3</span>
+    <h3>Confirm your identity</h3>
+    <p>You will be asked to re-authenticate (re-enter your password or sign in with Google) to confirm the deletion request.</p>
+  </div>
+
+  <div class="step-card">
+    <span class="step-num">Step 4</span>
+    <h3>Confirm deletion</h3>
+    <p>Review the confirmation prompt and tap <strong>Delete My Account</strong>. Your account and personal data will be permanently deleted immediately.</p>
+  </div>
+
+  <h2>3. Delete by Email (App Not Available)</h2>
+  <p>If you have uninstalled SwiftMap or can no longer access your account, you can submit an account deletion request by emailing us. We will process your request within <strong>30 days</strong>.</p>
+
+  <div class="email-box">
+    <p>Send an email to <a href="mailto:sales@atech-tools.com">sales@atech-tools.com</a> with the subject line and body shown below. Use the email address linked to your SwiftMap account.</p>
+    <code>Subject: SwiftMap Account Deletion Request
+
+Hi,
+
+I would like to permanently delete my SwiftMap account and all associated personal data.
+
+Account email: [your SwiftMap account email]
+Full name: [your full name on the account]
+
+I understand this action is permanent and cannot be undone.</code>
+    <p style="margin-top: 10px; font-size: 13px; color: #8888AA;">We may ask you to verify your identity before processing the request. We will confirm by email once deletion is complete.</p>
+  </div>
+
+  <h2>4. Your GDPR Rights</h2>
+  <p>If you are located in the European Economic Area, you have additional data rights beyond deletion, including access, rectification, portability, and objection. To exercise any of these rights, contact us at <a href="mailto:sales@atech-tools.com">sales@atech-tools.com</a>. Full details are in our <a href="privacy.html">Privacy Policy</a>.</p>
+  <p>You also have the right to lodge a complaint with the Romanian supervisory authority: <a href="https://www.dataprotection.ro" target="_blank" rel="noopener noreferrer">ANSPDCP</a>.</p>
+
+  <h2>5. Contact Us</h2>
+  <p>For any questions about your account or data, contact us:</p>
+  <div class="company-box">
+    <div class="name">Atech Engineering Solutions SRL</div>
+    <div class="line">📍 Sat. Tomești, Com. Tomești, Jud. Iași, Romania</div>
+    <div class="line">📞 <a href="tel:+40729689610">+40 729 689 610</a></div>
+    <div class="line">✉️ <a href="mailto:sales@atech-tools.com">sales@atech-tools.com</a></div>
+    <div class="line">🌐 <a href="https://www.atech-tools.com" target="_blank" rel="noopener noreferrer">www.atech-tools.com</a></div>
+  </div>
+
+  <p style="text-align:center; margin-top: 16px;">
+    <a href="privacy.html">← Privacy Policy</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="terms.html">Terms of Service →</a>
+  </p>
+
+</div>
+
+<footer>
+  &copy; 2026 Atech Engineering Solutions SRL. All rights reserved.
+</footer>
+
+</body>
+</html>
